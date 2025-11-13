@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Float</title>
+    <style>
+        div {
+            display: inline-block;
+            width: 40%;
+        }
+
+        p {
+            font-size: 2em;
+        }
+
+        .nasi_kuning {
+            float: left;
+            background-color: aquamarine;
+            text-align: center;
+        }
+
+        .nasi_goreng {
+            float: right;
+            background-color: coral;
+            text-align: center;
+        }
+
+        /* img {
+            float: right;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+             */
+        /* } */
+
+        .nasikkuning{
+            float: left;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .nasiggoreng{
+            float: right;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+
+        footer {
+            clear: both;
+            text-align: center;
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <div class="nasi_kuning">
+        <h2>nasi kuning</h2>
+        <img src="nasi kuning.jpeg" class="nasikkuning" alt="sajian nasi kuning"  />
+        <p class="first-paragraph">Kuning wangi nasi santan.
+          Ayam goreng kering tempe. Perkedel kentang.
+          Tabur bawang
+          kriuk
+          kerupuk. Tunggu teman dadar iris. Perut lapar panggil-panggil. Jangan dingin tidak enak.
+          Bentuk
+          gunung
+          sendok ciduk. Habis di piring.</p>
+    </div>
+    <div class="nasi_goreng">
+        <h2>Nasi goreng</h2>
+        <img src="nasi goreng.jpeg" class="nasiggoreng" alt="sajian nasi goreng" />
+        <p class="second-paragraph">Wajan panas minyak goyang aduk nasi benci lembek.
+          Bunyi oseng wangi sekali.
+          Telur ceplok
+          mata
+          goyang. Suka pedas. Acar segar kerupuk renyah. Jangan sayur terlalu banyak.
+          Makan
+          malam-malam
+          hangat. Kecap manis. Piring kosong kenyang.</p>
+    </div>
+    <footer>Copyright. This is the footer</footer>
+</body>
+</html>
